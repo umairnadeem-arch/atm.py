@@ -1,0 +1,33 @@
+# Python ATM Management System
+
+## About the Project
+A simple console-based ATM Management System developed using Python. It allows users to perform basic banking operations through a menu-driven interface.
+
+## Features
+- Cash Withdrawal
+- Cash Deposit
+- Balance Inquiry
+- Exit Option
+- Insufficient Balance Check
+
+## Technologies Used
+- Python 3
+
+## Concepts Used
+- While Loops
+- If-Else Statements
+- Variables
+- User Input
+- Arithmetic Operations
+
+## Initial Balance
+500,000
+
+## How to Run
+1. Install Python 3.
+2. Download the project.
+3. Open the project folder in VS Code.
+4. Run `python atm.py` in the terminal.
+
+## Author
+Umair Nadeem
